@@ -9,91 +9,78 @@ import { TeamMemberModal } from "@/components/ui/team-member-modal";
 const teamMembers = [
   {
     id: "1",
-    name: "Alex Chen",
-    position: "Creative Director",
-    department: "Design & Strategy",
-    bio: "Visionary creative leader with 10+ years of experience in brand design and digital innovation. Passionate about creating meaningful connections between brands and their audiences.",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
-    skills: ["Brand Strategy", "Creative Direction", "UI/UX Design", "Team Leadership", "Design Systems"],
-    experience: "10+ years in creative leadership roles at top agencies including Pentagram and IDEO. Led rebranding projects for Fortune 500 companies.",
-    education: "MFA in Graphic Design from Art Center College of Design, BA in Visual Communications from UCLA",
+    name: "Rohan Mehta",
+    position: "Lead Photographer",
+    department: "Photography",
+    bio: "With a keen eye for detail and a passion for storytelling, Rohan captures the essence of every moment.",
+    image: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=400&h=400&fit=crop&crop=face",
+    skills: ["Wedding Photography", "Portraiture", "Candid Shots", "Lighting"],
+    experience: "12+ years of professional photography experience.",
+    education: "Diploma in Photography from the National Institute of Design.",
     contact: {
-      email: "alex.chen@cosmicvision.com",
-      phone: "+1 (555) 123-4567",
-      linkedin: "https://linkedin.com/in/alexchen",
-      twitter: "https://twitter.com/alexchen"
+      email: "rohan.mehta@photonest.com",
+      linkedin: "https://linkedin.com/in/rohanmehta"
     },
     achievements: [
-      "Led rebranding for 3 Fortune 500 companies",
-      "Winner of 15+ international design awards",
-      "Featured speaker at Design Week conferences",
-      "Published author on design thinking methodologies"
+      "Photographer of the Year 2022",
+      "Featured in Vogue India"
     ]
   },
   {
     id: "2",
-    name: "Sarah Johnson",
-    position: "Lead Developer",
-    department: "Technology",
-    bio: "Full-stack developer and tech innovator specializing in cutting-edge web technologies and performance optimization. Believes in creating digital experiences that are both beautiful and blazingly fast.",
-    image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
-    skills: ["React", "Next.js", "TypeScript", "Node.js", "Cloud Architecture", "Performance Optimization"],
-    experience: "8+ years in full-stack development with expertise in modern web technologies. Previously at Google and Vercel.",
-    education: "MS in Computer Science from Stanford University, BS in Software Engineering from MIT",
+    name: "Priya Sharma",
+    position: "Studio Manager",
+    department: "Operations",
+    bio: "Priya ensures that every client has a seamless and enjoyable experience from start to finish.",
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face",
+    skills: ["Client Relations", "Project Management", "Scheduling"],
+    experience: "8+ years in studio management.",
+    education: "MBA from Indian School of Business.",
     contact: {
-      email: "sarah.johnson@cosmicvision.com",
-      linkedin: "https://linkedin.com/in/sarahjohnson",
-      github: "https://github.com/sarahjohnson"
+      email: "priya.sharma@photonest.com",
+      linkedin: "https://linkedin.com/in/priyasharma"
     },
     achievements: [
-      "Built scalable systems serving 10M+ users",
-      "Open source contributor with 50K+ GitHub stars",
-      "Tech conference speaker and workshop leader",
-      "Certified AWS Solutions Architect"
+      "Streamlined studio workflow, increasing efficiency by 40%",
+      "Maintained a 99% client satisfaction rate"
     ]
   },
   {
     id: "3",
-    name: "Marcus Rodriguez",
-    position: "Brand Strategist",
-    department: "Strategy & Research",
-    bio: "Strategic thinker who transforms complex business challenges into compelling brand narratives. Expert in market research, consumer psychology, and brand positioning.",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
-    skills: ["Brand Strategy", "Market Research", "Consumer Psychology", "Data Analysis", "Strategic Planning"],
-    experience: "12+ years in brand strategy and marketing consulting. Former strategy director at Ogilvy and McKinsey & Company.",
-    education: "MBA from Harvard Business School, BA in Psychology from Yale University",
+    name: "Arjun Verma",
+    position: "Cinematographer",
+    department: "Videography",
+    bio: "Arjun creates stunning wedding films that are both cinematic and deeply personal.",
+    image: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&h=400&fit=crop&crop=face",
+    skills: ["Cinematography", "Storytelling", "Video Editing", "Drone Operation"],
+    experience: "10+ years in wedding cinematography.",
+    education: "M.A. in Film and Video Production from Jamia Millia Islamia.",
     contact: {
-      email: "marcus.rodriguez@cosmicvision.com",
-      phone: "+1 (555) 234-5678",
-      linkedin: "https://linkedin.com/in/marcusrodriguez"
+      email: "arjun.verma@photonest.com",
+      linkedin: "https://linkedin.com/in/arjunverma"
     },
     achievements: [
-      "Developed strategies for 50+ global brands",
-      "Increased brand value by $2B+ across portfolio",
-      "Published researcher in consumer behavior",
-      "Harvard Business Review contributor"
+      "Best Wedding Film at the Great Indian Wedding Awards",
+      "Over 5 million views on YouTube"
     ]
   },
   {
     id: "4",
-    name: "Emily Zhang",
-    position: "UX Designer",
-    department: "Design & Research",
-    bio: "User experience designer passionate about creating intuitive and accessible digital experiences. Combines data-driven insights with human-centered design principles.",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
-    skills: ["User Research", "Interaction Design", "Prototyping", "Accessibility", "Design Systems", "Figma"],
-    experience: "6+ years in UX design with focus on enterprise and consumer applications. Previously at Airbnb and Spotify.",
-    education: "MS in Human-Computer Interaction from Carnegie Mellon, BA in Cognitive Science from UC Berkeley",
+    name: "Saanvi Gupta",
+    position: "Photo Editor",
+    department: "Post-Production",
+    bio: "Saanvi's artistic touch and technical expertise bring out the best in every photograph.",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400&h=400&fit=crop&crop=face",
+    skills: ["Photo Retouching", "Color Grading", "Album Design"],
+    experience: "7+ years in photo editing and post-production.",
+    education: "Certificate in Digital Imaging from Shari Academy.",
     contact: {
-      email: "emily.zhang@cosmicvision.com",
-      linkedin: "https://linkedin.com/in/emilyzhang",
-      twitter: "https://twitter.com/emilyzhang"
+      email: "saanvi.gupta@photonest.com",
+      linkedin: "https://linkedin.com/in/saanvigupta"
     },
     achievements: [
-      "Improved user engagement by 300% across products",
-      "Led accessibility initiatives reaching 1M+ users",
-      "Design mentor for underrepresented communities",
-      "UX research published in ACM conferences"
+      "Edited over 1000 wedding albums",
+      "Known for her signature warm and timeless editing style"
     ]
   }
 ];

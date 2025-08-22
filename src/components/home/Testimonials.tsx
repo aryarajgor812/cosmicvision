@@ -9,29 +9,29 @@ import { Star, ArrowLeft, ArrowRight, Quote } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    name: "Elara Moonstone",
-    position: "CEO, Nebula Enterprises",
-    company: "Nebula Enterprises",
-    comment: "CosmicVision transformed our brand into something truly stellar. Their creative approach and strategic thinking helped us stand out in a crowded market. The team's commitment to excellence and attention to detail exceeded our expectations.",
-    avatar: "https://ext.same-assets.com/4270750593/281581329.webp",
+    name: "Priya & Rohan",
+    position: "Wedding Couple",
+    company: "",
+    comment: "PhotoNest Studio captured our wedding day perfectly. The photos are absolutely breathtaking, and they managed to capture all the emotions of the day. We couldn't be happier!",
+    avatar: "https://images.unsplash.com/photo-1541836933924-f5b4d7e1c948?w=400&h=400&fit=crop&crop=face",
     rating: 5
   },
   {
     id: 2,
-    name: "Orion Starfield",
-    position: "Marketing Director, Stellar Systems",
-    company: "Stellar Systems",
-    comment: "Working with CosmicVision has been a journey through the cosmos! Their team understood our vision perfectly and delivered a website that captures the essence of our brand. The design is not just visually stunning but also highly functional.",
-    avatar: "https://ext.same-assets.com/4270750593/1934781008.webp",
+    name: "Anjali's Parents",
+    position: "Parents of the Bride",
+    company: "",
+    comment: "The team at PhotoNest was professional, and a joy to work with. They made everyone feel comfortable, and the resulting photos are a treasure we will cherish forever.",
+    avatar: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=400&h=400&fit=crop&crop=face",
     rating: 5
   },
   {
     id: 3,
-    name: "Nova Bright",
-    position: "Founder, Galaxy Innovations",
-    company: "Galaxy Innovations",
-    comment: "The CosmicVision team brings a rare combination of creativity, technical expertise, and business acumen. They didn't just redesign our brand; they reimagined what it could be. Our engagement metrics have skyrocketed since launch.",
-    avatar: "https://ext.same-assets.com/4270750593/873650197.webp",
+    name: "Sameer & Meera",
+    position: "Wedding Couple",
+    company: "",
+    comment: "We are so grateful to PhotoNest for their incredible work. They have a true gift for storytelling, and our wedding album is a beautiful narrative of our special day.",
+    avatar: "https://images.unsplash.com/photo-1606802382343-6d43a7c14a44?w=400&h=400&fit=crop&crop=face",
     rating: 5
   },
 ];

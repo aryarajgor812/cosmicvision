@@ -19,43 +19,43 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 const projects = [
   {
     id: "project-1",
-    title: "Nebula Energy Drink",
-    category: "Branding • Packaging • Web Design",
-    description: "A cosmic energy drink for the new age explorer",
-    image: "https://ext.same-assets.com/3832141551/2018733539.svg",
-    link: "/portfolio/nebula"
+    title: "The Grand Ceremony",
+    category: "Wedding Photography",
+    description: "A beautiful moment from a traditional ceremony.",
+    image: "https://images.unsplash.com/photo-1606802382343-6d43a7c14a44?q=80&w=2070&auto=format&fit=crop",
+    link: "/portfolio/grand-ceremony"
   },
   {
     id: "project-2",
-    title: "Constellation Finance",
-    category: "UI/UX • Web Development",
-    description: "Illuminating the path to financial freedom",
-    image: "https://ext.same-assets.com/3832141551/2906192847.webp",
-    link: "/portfolio/constellation"
+    title: "Bridal Portraits",
+    category: "Portrait Photography",
+    description: "Elegant portraits capturing the bride's beauty.",
+    image: "https://images.unsplash.com/photo-1617981031341-e374be23806c?q=80&w=1925&auto=format&fit=crop",
+    link: "/portfolio/bridal-portraits"
   },
   {
     id: "project-3",
-    title: "Orbit Communications",
-    category: "Branding • Marketing",
-    description: "Revolving around your messaging needs",
-    image: "https://ext.same-assets.com/3832141551/336984055.webp",
-    link: "/portfolio/orbit"
+    title: "Couple's Moments",
+    category: "Candid Photography",
+    description: "Capturing the love and joy between the couple.",
+    image: "https://images.unsplash.com/photo-1588973216172-44a78c10d5da?q=80&w=2070&auto=format&fit=crop",
+    link: "/portfolio/couples-moments"
   },
   {
     id: "project-4",
-    title: "Stellar Apparel",
-    category: "Branding • Photography",
-    description: "Fashion that's out of this world",
-    image: "https://ext.same-assets.com/3832141551/962726883.avif",
-    link: "/portfolio/stellar"
+    title: "Vibrant Details",
+    category: "Detail Photography",
+    description: "The small details that make the day special.",
+    image: "https://images.unsplash.com/photo-1617952331494-2f22f799cf42?q=80&w=1964&auto=format&fit=crop",
+    link: "/portfolio/vibrant-details"
   },
   {
     id: "project-5",
-    title: "Galactic Cuisine",
-    category: "Branding • Packaging • Photography",
-    description: "Taste the universe in every bite",
-    image: "https://ext.same-assets.com/3832141551/2357494123.webp",
-    link: "/portfolio/galactic"
+    title: "The Celebration",
+    category: "Event Photography",
+    description: "The energy and excitement of the celebration.",
+    image: "https://images.unsplash.com/photo-1592214388339-add969234857?q=80&w=2070&auto=format&fit=crop",
+    link: "/portfolio/the-celebration"
   },
 ];
 

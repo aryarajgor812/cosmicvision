@@ -50,24 +50,15 @@ export default {
           '4': 'hsl(var(--chart-4))',
           '5': 'hsl(var(--chart-5))'
         },
-        // Premium aesthetic colors
-        cosmic: {
-          'deep-blue': '#0a0e27',
-          'midnight': '#1a1b3a',
-          'purple': '#6366f1',
-          'violet': '#8b5cf6',
-          'teal': '#06b6d4',
-          'cyan': '#22d3ee',
-          'light': '#f8fafc',
-          'dark': '#0f0f23',
-          'nebula-pink': '#ec4899',
-          'rose': '#f43f5e',
-          'amber': '#f59e0b',
-          'emerald': '#10b981',
-          'slate': '#64748b',
-          'zinc': '#71717a',
-          'star-yellow': '#fbbf24',
-          'galaxy-blue': '#3b82f6'
+        // Traditional and aesthetic colors
+        brand: {
+          'primary': '#8B4513', // SaddleBrown
+          'secondary': '#D2B48C', // Tan
+          'accent': '#F5DEB3', // Wheat
+          'background': '#FFF8DC', // Cornsilk
+          'text': '#5C4033', // Dark Brown
+          'light': '#F5F5DC', // Beige
+          'dark': '#A0522D', // Sienna
         }
       },
       borderRadius: {
@@ -146,9 +137,8 @@ export default {
         'pulse-glow': 'pulse-glow 3s ease-in-out infinite'
       },
       fontFamily: {
-        'space-grotesk': ['Space Grotesk', 'sans-serif'],
-        'inter': ['Inter', 'sans-serif'],
-        'orbitron': ['Orbitron', 'sans-serif']
+        'cinzel': ['Cinzel', 'serif'],
+        'raleway': ['Raleway', 'sans-serif']
       }
     }
   },
