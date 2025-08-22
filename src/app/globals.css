@@ -8,50 +8,50 @@
 
 @layer base {
   :root {
-    /* Light mode colors - Traditional & Aesthetic */
-    --background: 35 100% 98%; /* Slightly off-white, like old paper */
-    --foreground: 25 25% 25%; /* Dark, earthy brown for text */
-    --card: 35 80% 94%;
-    --card-foreground: 25 25% 25%;
-    --popover: 35 80% 94%;
-    --popover-foreground: 25 25% 25%;
-    --primary: 30 60% 50%; /* A warm, inviting brown */
-    --primary-foreground: 35 100% 98%;
-    --secondary: 35 40% 70%; /* A muted, complementary tan */
-    --secondary-foreground: 25 25% 25%;
-    --muted: 35 60% 90%;
-    --muted-foreground: 30 25% 45%;
-    --accent: 35 65% 60%; /* A soft, warm gold/wheat color */
-    --accent-foreground: 25 25% 25%;
+    /* Light mode colors - Colorful & Aesthetic */
+    --background: 45 100% 98%; /* A very light, warm cream */
+    --foreground: 20 10% 25%; /* A dark, warm gray for text */
+    --card: 40 100% 96%;
+    --card-foreground: 20 10% 25%;
+    --popover: 40 100% 96%;
+    --popover-foreground: 20 10% 25%;
+    --primary: 0 72% 43%; /* Rich Red */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 95% 58%; /* Vibrant Gold */
+    --secondary-foreground: 20 10% 25%;
+    --muted: 45 80% 92%;
+    --muted-foreground: 20 10% 45%;
+    --accent: 327 82% 60%; /* Bright Pink */
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 70% 50%;
-    --destructive-foreground: 35 100% 98%;
-    --border: 35 20% 80%;
-    --input: 35 20% 80%;
-    --ring: 30 60% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 45 20% 88%;
+    --input: 45 20% 88%;
+    --ring: 0 72% 43%;
     --radius: 0.5rem;
   }
 
   .dark {
-    /* Dark mode colors - Traditional & Aesthetic */
-    --background: 25 25% 15%; /* Deep, rich brown */
-    --foreground: 35 60% 90%; /* Soft, light beige for text */
-    --card: 30 25% 20%;
-    --card-foreground: 35 60% 90%;
-    --popover: 30 25% 20%;
-    --popover-foreground: 35 60% 90%;
-    --primary: 35 65% 60%; /* Soft, warm gold/wheat */
-    --primary-foreground: 25 25% 15%;
-    --secondary: 35 40% 70%; /* Muted tan */
-    --secondary-foreground: 25 25% 15%;
-    --muted: 30 25% 25%;
-    --muted-foreground: 35 60% 80%;
-    --accent: 40 70% 75%; /* A slightly brighter, warm accent */
-    --accent-foreground: 25 25% 15%;
-    --destructive: 0 50% 40%;
-    --destructive-foreground: 35 60% 90%;
-    --border: 30 25% 25%;
-    --input: 30 25% 25%;
-    --ring: 35 65% 60%;
+    /* Dark mode colors - Colorful & Aesthetic */
+    --background: 20 10% 10%; /* A very dark, warm gray */
+    --foreground: 45 80% 92%; /* Light cream for text */
+    --card: 20 10% 15%;
+    --card-foreground: 45 80% 92%;
+    --popover: 20 10% 15%;
+    --popover-foreground: 45 80% 92%;
+    --primary: 0 72% 50%; /* Rich Red */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 95% 65%; /* Vibrant Gold */
+    --secondary-foreground: 20 10% 10%;
+    --muted: 20 10% 20%;
+    --muted-foreground: 45 80% 80%;
+    --accent: 327 82% 65%; /* Bright Pink */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 20 10% 20%;
+    --input: 20 10% 20%;
+    --ring: 0 72% 50%;
   }
 }
 

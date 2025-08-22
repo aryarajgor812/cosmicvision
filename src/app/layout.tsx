@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import ClientBody from "./ClientBody";
+import { AnimationProvider } from "@/context/AnimationContext";
 
 export const metadata: Metadata = {
-  title: "CosmicVision | Branding & Creative Agency",
+  title: "PhotoNest Studio | Indian Wedding Photography",
   description:
-    "Transform your brand with CosmicVision, a premier branding and creative agency specializing in branding, UI/UX design, web development, and more.",
+    "Capturing the beauty and emotion of Indian weddings with a colorful and aesthetic style. PhotoNest Studio is a premier Indian wedding photography studio.",
   keywords:
-    "branding agency, creative agency, web design, UI/UX design, logo design, web development, packaging design, branding strategy",
-  authors: [{ name: "CosmicVision Team" }],
-  creator: "CosmicVision",
-  publisher: "CosmicVision",
+    "indian wedding photography, wedding photographer, indian wedding photographer, colorful wedding photography, aesthetic wedding photography",
+  authors: [{ name: "PhotoNest Studio" }],
+  creator: "PhotoNest Studio",
+  publisher: "PhotoNest Studio",
   formatDetection: {
     email: false,
     address: false,
@@ -26,7 +27,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body suppressHydrationWarning className="antialiased">
-        <ClientBody>{children}</ClientBody>
+        <AnimationProvider>
+          <ClientBody>{children}</ClientBody>
+        </AnimationProvider>
       </body>
     </html>
   );

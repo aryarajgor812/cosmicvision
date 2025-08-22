@@ -1,35 +1,79 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import Link from "next/link";
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { useAnimation } from "@/context/AnimationContext";
 
 export default function Hero() {
+  const { hasHeroAnimationPlayed, setHeroAnimationPlayed } = useAnimation();
+  const targetRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: targetRef,
+    offset: ["end end", "end start"],
+  });
+  const opacity = useTransform(scrollYProgress, [0, 0.5], [1, 0]);
+  const scale = useTransform(scrollYProgress, [0, 0.5], [1, 0.8]);
+  const y = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
+
+  useEffect(() => {
+    if (!hasHeroAnimationPlayed) {
+      setHeroAnimationPlayed(true);
+    }
+  }, [hasHeroAnimationPlayed, setHeroAnimationPlayed]);
+
+  const text = "PhotoNest Studio";
+  const colors = ["#B91C1C", "#FBBF24", "#EC4899"];
+
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-brand-background">
-      {/* Background Image */}
-      <div
+    <motion.section
+      ref={targetRef}
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-brand-background"
+      style={{ opacity }}
+    >
+      <motion.div
         className="absolute inset-0 z-0 bg-cover bg-center"
         style={{
           backgroundImage: "url('https://images.unsplash.com/photo-1592214388339-add969234857?q=80&w=2070&auto=format&fit=crop')",
+          y,
+          scale,
         }}
       >
         <div className="absolute inset-0 bg-black/50"></div>
-      </div>
+      </motion.div>
 
-      {/* Content */}
       <div className="container relative z-10 px-4 py-32 mx-auto flex flex-col items-center text-center">
         <motion.h1
           className="text-4xl md:text-6xl lg:text-8xl font-cinzel font-bold leading-tight md:leading-tight mb-8 text-white"
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: 1.2,
-            ease: [0.23, 1, 0.32, 1],
+          initial="hidden"
+          animate={!hasHeroAnimationPlayed ? "visible" : "hidden"}
+          variants={{
+            hidden: { opacity: 0 },
+            visible: {
+              opacity: 1,
+              transition: {
+                staggerChildren: 0.1,
+              },
+            },
           }}
         >
-          PhotoNest Studio
+          {text.split("").map((char, index) => (
+            <motion.span
+              key={index}
+              variants={{
+                hidden: { opacity: 0, y: 50 },
+                visible: {
+                  opacity: 1,
+                  y: 0,
+                  color: colors[index % colors.length],
+                },
+              }}
+            >
+              {char}
+            </motion.span>
+          ))}
         </motion.h1>
 
         <motion.p
@@ -39,7 +83,7 @@ export default function Hero() {
           transition={{
             duration: 1,
             ease: [0.23, 1, 0.32, 1],
-            delay: 0.5,
+            delay: !hasHeroAnimationPlayed ? text.length * 0.1 + 0.5 : 0,
           }}
         >
           Capturing life's most precious moments with elegance and artistry.
@@ -52,42 +96,29 @@ export default function Hero() {
           transition={{
             duration: 0.8,
             ease: [0.23, 1, 0.32, 1],
-            delay: 1,
+            delay: !hasHeroAnimationPlayed ? text.length * 0.1 + 1 : 0,
           }}
         >
-          <motion.div
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.98 }}
-            transition={{ type: "spring", stiffness: 400, damping: 17 }}
+          <Button
+            className="text-lg font-semibold px-10 py-6 group bg-brand-primary text-white hover:bg-brand-dark"
+            asChild
           >
-            <Button
-              className="text-lg font-semibold px-10 py-6 group bg-brand-primary text-white hover:bg-brand-dark"
-              asChild
-            >
-              <Link href="/portfolio">
-                View Portfolio
-                <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-              </Link>
-            </Button>
-          </motion.div>
-
-          <motion.div
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.98 }}
-            transition={{ type: "spring", stiffness: 400, damping: 17 }}
+            <Link href="/portfolio">
+              View Portfolio
+              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </Button>
+          <Button
+            variant="outline"
+            className="px-10 py-6 text-lg font-semibold bg-transparent text-white border-white hover:bg-white/10"
+            asChild
           >
-            <Button
-              variant="outline"
-              className="px-10 py-6 text-lg font-semibold bg-transparent text-white border-white hover:bg-white/10"
-              asChild
-            >
-              <Link href="/contact-us">
-                Contact Us
-              </Link>
-            </Button>
-          </motion.div>
+            <Link href="/contact-us">
+              Contact Us
+            </Link>
+          </Button>
         </motion.div>
       </div>
-    </section>
+    </motion.section>
   );
 }

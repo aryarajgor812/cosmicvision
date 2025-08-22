@@ -50,15 +50,15 @@ export default {
           '4': 'hsl(var(--chart-4))',
           '5': 'hsl(var(--chart-5))'
         },
-        // Traditional and aesthetic colors
+        // Colorful and aesthetic colors for Indian Wedding theme
         brand: {
-          'primary': '#8B4513', // SaddleBrown
-          'secondary': '#D2B48C', // Tan
-          'accent': '#F5DEB3', // Wheat
-          'background': '#FFF8DC', // Cornsilk
-          'text': '#5C4033', // Dark Brown
-          'light': '#F5F5DC', // Beige
-          'dark': '#A0522D', // Sienna
+          'primary': '#B91C1C', // A rich red
+          'secondary': '#FBBF24', // A vibrant gold
+          'accent': '#EC4899', // A bright pink
+          'background': '#FEF3C7', // A warm off-white
+          'text': '#44403C', // A dark, warm gray
+          'light': '#FFFBEB', // A very light cream
+          'dark': '#991B1B', // A deeper red
         }
       },
       borderRadius: {

@@ -33,19 +33,6 @@ const services = [
     link: "/services/pre-wedding-shoot"
   },
   {
-    id: "cinematography",
-    title: "Cinematic Films",
-    icon: <Film className="h-6 w-6 text-brand-primary" />,
-    description: "A beautifully crafted film that tells the story of your wedding day.",
-    features: [
-      "Highlight Reel",
-      "Full-Length Film",
-      "Drone Footage",
-      "Professional Editing"
-    ],
-    link: "/services/cinematography"
-  },
-  {
     id: "portrait-photography",
     title: "Portrait Photography",
     icon: <Users className="h-6 w-6 text-brand-primary" />,

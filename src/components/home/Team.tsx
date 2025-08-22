@@ -47,25 +47,6 @@ const teamMembers = [
   },
   {
     id: "3",
-    name: "Arjun Verma",
-    position: "Cinematographer",
-    department: "Videography",
-    bio: "Arjun creates stunning wedding films that are both cinematic and deeply personal.",
-    image: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&h=400&fit=crop&crop=face",
-    skills: ["Cinematography", "Storytelling", "Video Editing", "Drone Operation"],
-    experience: "10+ years in wedding cinematography.",
-    education: "M.A. in Film and Video Production from Jamia Millia Islamia.",
-    contact: {
-      email: "arjun.verma@photonest.com",
-      linkedin: "https://linkedin.com/in/arjunverma"
-    },
-    achievements: [
-      "Best Wedding Film at the Great Indian Wedding Awards",
-      "Over 5 million views on YouTube"
-    ]
-  },
-  {
-    id: "4",
     name: "Saanvi Gupta",
     position: "Photo Editor",
     department: "Post-Production",
@@ -100,31 +81,18 @@ export default function Team() {
   };
 
   return (
-    <section className="py-24 bg-gradient-to-b from-cosmic-dark to-cosmic-midnight relative overflow-hidden">
-      {/* Background Elements */}
-      <div className="absolute top-0 left-0 w-full h-full">
-        <div className="absolute top-20 right-10 w-96 h-96 rounded-full bg-cosmic-purple/5 blur-3xl" />
-        <div className="absolute bottom-20 left-10 w-80 h-80 rounded-full bg-cosmic-cyan/5 blur-3xl" />
-      </div>
-
-      <div className="container mx-auto px-4 relative z-10">
+    <section className="py-24 bg-brand-background">
+      <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-          >
-            <h2 className="text-3xl md:text-5xl font-space-grotesk font-bold mb-4">
-              Meet Our <span className="text-gradient">Cosmic Team</span>
-            </h2>
-            <p className="text-xl text-cosmic-light/70 max-w-2xl mx-auto">
-              Talented individuals united by a passion for creating extraordinary digital experiences that push the boundaries of what's possible.
-            </p>
-          </motion.div>
+          <h2 className="text-3xl md:text-5xl font-cinzel font-bold mb-4 text-brand-text">
+            Meet Our Team
+          </h2>
+          <p className="text-xl text-brand-text/80 max-w-2xl mx-auto font-raleway">
+            The passionate individuals dedicated to capturing your memories.
+          </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
           {teamMembers.map((member, index) => (
             <motion.div
               key={member.id}
@@ -132,47 +100,29 @@ export default function Team() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="cosmic-card p-6 interactive-element group"
+              className="bg-white rounded-xl shadow-lg p-6 text-center group cursor-pointer"
               onClick={() => handleMemberClick(member)}
             >
-              <div className="relative mb-4">
-                <div className="w-full aspect-square rounded-xl overflow-hidden border border-white/10">
-                  <Image
-                    src={member.image}
-                    alt={member.name}
-                    width={300}
-                    height={300}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                </div>
-                <div className="absolute -bottom-2 -right-2 w-6 h-6 bg-cosmic-emerald rounded-full border-2 border-cosmic-dark" />
+              <div className="relative mb-4 inline-block">
+                <Image
+                  src={member.image}
+                  alt={member.name}
+                  width={128}
+                  height={128}
+                  className="rounded-full border-4 border-brand-secondary"
+                />
               </div>
 
-              <div className="text-center">
-                <h3 className="text-xl font-space-grotesk font-semibold text-cosmic-light mb-1 group-hover:text-cosmic-purple transition-colors">
-                  {member.name}
-                </h3>
-                <p className="text-cosmic-purple mb-1">{member.position}</p>
-                <p className="text-sm text-cosmic-light/60">{member.department}</p>
-              </div>
-
-              <div className="mt-4 pt-4 border-t border-white/10">
-                <p className="text-sm text-cosmic-light/70 line-clamp-3">
-                  {member.bio}
-                </p>
-              </div>
-
-              <div className="mt-4 text-center">
-                <span className="text-sm text-cosmic-cyan group-hover:text-cosmic-violet transition-colors">
-                  Click to view profile →
-                </span>
-              </div>
+              <h3 className="text-xl font-cinzel font-semibold text-brand-text mb-1 group-hover:text-brand-primary transition-colors">
+                {member.name}
+              </h3>
+              <p className="text-brand-primary mb-1 font-raleway">{member.position}</p>
+              <p className="text-sm text-brand-text/60 font-raleway">{member.department}</p>
             </motion.div>
           ))}
         </div>
       </div>
 
-      {/* Team Member Modal */}
       <TeamMemberModal
         member={selectedMember}
         isOpen={isModalOpen}

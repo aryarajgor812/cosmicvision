@@ -22,16 +22,8 @@ const mainNav = [
   { name: "Portfolio", href: "/portfolio" },
   {
     name: "Services",
-    href: "#",
-    submenu: [
-      { name: "Wedding Photography", href: "/services/wedding-photography" },
-      { name: "Pre-Wedding Shoot", href: "/services/pre-wedding-shoot" },
-      { name: "Cinematic Films", href: "/services/cinematography" },
-      { name: "Portrait Photography", href: "/services/portrait-photography" },
-      { name: "Destination Weddings", href: "/services/destination-weddings" },
-    ],
+    href: "/services",
   },
-  { name: "Films", href: "/films" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -114,7 +106,7 @@ export default function Header() {
             className="border-brand-primary text-brand-primary hover:bg-brand-primary hover:text-white"
             asChild
           >
-            <Link href="/contact-us">Contact Us</Link>
+            <Link href="/contact">Contact Us</Link>
           </Button>
         </div>
 
@@ -189,7 +181,7 @@ export default function Header() {
                   className="w-full bg-brand-primary hover:bg-brand-dark text-white"
                   asChild
                 >
-                  <Link href="/contact-us">Contact Us</Link>
+                  <Link href="/contact">Contact Us</Link>
                 </Button>
               </div>
             </div>
